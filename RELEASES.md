@@ -30,6 +30,27 @@ preparation must then:
 
 These are preparation steps, not publication or production authorization.
 
+## Firmware
+
+A board ships with the firmware a customer gets from the upstream project's
+own tool: the unmodified release build for the board's target, with the
+target's defaults. Updating through that tool gives the customer what was
+shipped.
+
+| Product | Firmware | Target | Customer tool | Set at flashing |
+|---|---|---|---|---|
+| OpenFC | Betaflight release | manufacturer `OPDR` in [betaflight/config](https://github.com/betaflight/config) | [Betaflight App](https://app.betaflight.com) | nothing |
+| OpenRX | ExpressLRS release | vendor `opendrone` in [ExpressLRS/targets](https://github.com/ExpressLRS/targets) | [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator) | regulatory domain of the destination market (EU: LBT, United States: FCC); no binding phrase |
+| OpenESC | AM32 release | `OPENESC_20_F421`, `OPENESC_30_F421` | [am32.ca](https://am32.ca) | nothing |
+
+A target that is not yet in an upstream release ships as that release's tag
+built with the board's target files and no other change. A fix the board needs
+goes upstream and ships with the release that contains it. Production test
+records the exact build flashed onto each batch.
+
+Radio certification testing uses a separate laboratory build with test modes,
+such as continuous transmit on a fixed channel. It never ships.
+
 ## Human release decisions
 
 A maintainer selects the release scope and revision, reviews any changed
