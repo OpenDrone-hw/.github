@@ -40,7 +40,7 @@ shipped.
 | Product | Firmware | Target | Customer tool | Set at flashing |
 |---|---|---|---|---|
 | OpenFC | Betaflight release | manufacturer `OPDR` in [betaflight/config](https://github.com/betaflight/config) | [Betaflight App](https://app.betaflight.com) | nothing |
-| OpenRX | ExpressLRS release | vendor `opendrone` in [ExpressLRS/targets](https://github.com/ExpressLRS/targets) | [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator) | regulatory domain of the destination market (EU: LBT, United States: FCC); no binding phrase |
+| OpenRX | ExpressLRS release | vendor `opendrone` in [ExpressLRS/targets](https://github.com/ExpressLRS/targets), from [OpenDrone-hw/ExpressLRS-targets](https://github.com/OpenDrone-hw/ExpressLRS-targets) | [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator) | regulatory domain FCC (915 MHz and 2.4 GHz ISM); no binding phrase |
 | OpenESC | AM32 release | `OPENESC_20_F421`, `OPENESC_30_F421` | [am32.ca](https://am32.ca) | nothing |
 
 A target that is not yet in an upstream release ships as that release's tag
