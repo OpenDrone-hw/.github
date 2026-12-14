@@ -38,11 +38,6 @@ git switch -c my-change
 Read the repository's `README.md` and `AGENTS.md` for the design and its checks.
 In your pull request, explain what changed, why, and how you checked it.
 
-## Why contribute?
-
-Open designs let people understand, repair and adapt the hardware they own.
-Each improvement you share can help the next person build it.
-
 ## Two kinds of designs
 
 - **Electronics.** Fork the project and edit its KiCad files on a branch.
@@ -86,14 +81,9 @@ Admins and the Incutec team manage the project topics.
 
 ## 1. Planned
 
-No design exists yet. The README records the current specification and its
-supporting evidence; discussion happens on Discord.
-
-`README.md` states what the project is, why it exists, its constraints and the
-decisions supported by current evidence. `AGENTS.md` gives contributors a
-concise one-view repository brief without assignments or speculative tasks.
-A `research/` folder may collect inspiration: competing products,
-teardowns, candidate parts. 
+Use `README.md` to explain the problem, design constraints and evidence for
+each decision. Keep contributor instructions in `AGENTS.md`. Put teardowns,
+comparisons and candidate parts in `research/` if you have them.
 
 **Propose a project.** Describe what you want to build and why on Discord.
 If you have a design or research to share, link it there. Ask an admin about
@@ -107,10 +97,10 @@ adding the project to the [roadmap](https://opendrone.be/roadmap).
 2. Clone it with `git clone --recurse-submodules`. The template carries the
    shared library as the submodule `hardware/KiCad-Library`, see
    [Parts](#parts-reduce-reuse-recycle).
-3. Write the specification into `README.md`. The template README is the
-   planned-stage skeleton: fill the brackets, keep the section order.
-4. Fill `AGENTS.md` with verified repository facts. Omit sections that do not
-   yet apply; do not add assignments, TODOs or speculative decisions.
+3. Replace the bracketed fields in the template `README.md` with your
+   specification. Keep the section order.
+4. Fill `AGENTS.md` with verified facts about the repository. Omit sections
+   that do not apply. Keep assignments and proposed changes in issues.
 5. `gh repo edit OpenDrone-hw/<repo> --add-topic status-planned` (admin), and
    the shared topics `open-hardware`, `kicad` (or `cad`), plus one for the
    product kind: `esc`, `flight-controller`, `receiver`, `vtx`, `remote-id`,
