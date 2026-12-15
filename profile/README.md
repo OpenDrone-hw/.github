@@ -1,78 +1,62 @@
 <img width="1600" height="900" alt="OpenDrone" src="https://github.com/user-attachments/assets/faf0ea5a-dfae-4d2d-9cbd-ef9c408f94bf" />
 
-
-
 <p align="center">
-  <strong>Open Source FPV hardware for all.</strong><br/>
+  <strong>Open source FPV hardware for all.</strong>
 </p>
 
 <p align="center">
-  <a href="https://opendrone.be">opendrone.be</a> ·
+  <a href="https://opendrone.be/products">Shop</a> ·
+  <a href="https://opendrone.be/guides">Guides</a> ·
+  <a href="https://opendrone.be/roadmap">Roadmap</a><br/>
+  <a href="https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md">Contribute</a> ·
   <a href="https://discord.gg/v3sWmTcx3R">Discord</a> ·
-  <a href="https://opendrone.be/preorder">Preorder</a> ·
-  <a href="https://opendrone.be/roadmap">Roadmap</a> ·
   <a href="https://opendrone.be/newsletter">Newsletter</a>
 </p>
 
----
-
 ## Hardware
 
-Hardware is CERN-OHL-S-2.0. Status is the `status-*` topic on each repository, the same one [opendrone.be/roadmap](https://opendrone.be/roadmap) shows.
+Choose your model to explore the design or report an issue. For help with an order, [contact support](https://opendrone.be/support).
 
-### Sold in the shop
-
-| Repo | What it is | Status |
-|---|---|---|
-| [OpenFC-Lite](https://github.com/OpenDrone-hw/OpenFC-Lite) | Betaflight flight controller, RP2354B, 30.5x30.5 mm, 3-8S | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFC-Lite.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenFC-Lite-Mini](https://github.com/OpenDrone-hw/OpenFC-Lite-Mini) | Betaflight flight controller, RP2354A, 20x20 mm, 3-6S | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFC-Lite-Mini.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenESC-30x30](https://github.com/OpenDrone-hw/OpenESC-30x30) | 4-in-1 AM32 ESC, 30.5x30.5 mm, 2-8S | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenESC-30x30.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenESC-20x20](https://github.com/OpenDrone-hw/OpenESC-20x20) | 4-in-1 AM32 ESC, 20x20 mm, 2-6S | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenESC-20x20.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenRX-Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) | 2.4 GHz ExpressLRS receiver, ceramic antenna | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Lite.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenRX-Lite-UFL](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL) | 2.4 GHz ExpressLRS receiver, U.FL antenna | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Lite-UFL.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenRX-Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) | Dual-band ExpressLRS receiver, one LR1121 radio, one U.FL antenna | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Mono.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) | Dual-radio, dual-band ExpressLRS receiver for Gemini and Xrossband | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Gemini.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenFrame-3F](https://github.com/OpenDrone-hw/OpenFrame-3F) | CNC carbon fibre freestyle frame, 3" | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-3F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenFrame-5F](https://github.com/OpenDrone-hw/OpenFrame-5F) | CNC carbon fibre freestyle frame, 5" | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-5F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenMotor](https://github.com/OpenDrone-hw/OpenMotor) | OEM brushless motors | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenMotor.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-
-### Designs in progress, not sold
-
-| Repo | What it is | Status |
-|---|---|---|
-| [OpenAIO](https://github.com/OpenDrone-hw/OpenAIO) | Open-source AIO for 2-6S toothpick quads: flight controller, 4-in-1 AM32 ESC and ExpressLRS receiver, 25.5x25.5 mm | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenAIO.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenAIO-Whoop](https://github.com/OpenDrone-hw/OpenAIO-Whoop) | 1S whoop AIO: flight controller, 4-channel brushless ESC, ExpressLRS receiver and analog VTX, 25.5x25.5 mm | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenAIO-Whoop.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenVTX](https://github.com/OpenDrone-hw/OpenVTX) | Open-source 5.8 GHz analog video transmitter with software-defined OSD (RTC6705, STM32G4). Early stage, no schematic yet | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenVTX.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenRemoteID](https://github.com/OpenDrone-hw/OpenRemoteID) | Open hardware concept for a standalone Remote ID module: ESP32-C3 plus GNSS receiver. Incomplete, not a compliant product | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRemoteID.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [Charger](https://github.com/OpenDrone-hw/Charger) | Distributed USB-C LiPo charger for FPV packs. Specification only | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/Charger.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenGPS](https://github.com/OpenDrone-hw/OpenGPS) | GPS board. Planned, no design yet, help wanted | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenGPS.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenLED](https://github.com/BinaryHippie/OpenLED) | Arm LED board, 4x WS2812B. Lives in a contributor's account, not the org. CERN-OHL-S-2.0 | planned |
-
-### Shared
-
-| Repo | What it is |
+| Hardware | Repositories |
 |---|---|
-| [OpenRX](https://github.com/OpenDrone-hw/OpenRX) | ExpressLRS receiver family hub; the board sources live in the four OpenRX repositories above |
-| [KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library) | Shared KiCad symbol, footprint and 3D-model library |
-| [hardware-template](https://github.com/OpenDrone-hw/hardware-template) | Template for OpenDrone hardware repos |
-| [OpenDrone-Fixtures](https://github.com/OpenDrone-hw/OpenDrone-Fixtures) | Test fixtures, flashing jigs and bench boards |
-| [OpenDrone-Brand](https://github.com/OpenDrone-hw/OpenDrone-Brand) | Logos, colour tokens and usage rules, plus the generator |
-| [OpenDrone-Web](https://github.com/OpenDrone-hw/OpenDrone-Web) | The opendrone.be storefront |
-| [discord](https://github.com/OpenDrone-hw/discord) | Configuration as code and bot for the OpenDrone Discord server |
+| Flight controllers | [OpenFC-Lite](https://github.com/OpenDrone-hw/OpenFC-Lite) · [OpenFC-Lite-Mini](https://github.com/OpenDrone-hw/OpenFC-Lite-Mini) |
+| Speed controllers | [OpenESC-20x20](https://github.com/OpenDrone-hw/OpenESC-20x20) · [OpenESC-30x30](https://github.com/OpenDrone-hw/OpenESC-30x30) |
+| [OpenRX](https://github.com/OpenDrone-hw/OpenRX) receivers | [Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) · [Lite-UFL](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL) · [Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) · [Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) |
+| Frames | [OpenFrame-3F](https://github.com/OpenDrone-hw/OpenFrame-3F) · [OpenFrame-5F](https://github.com/OpenDrone-hw/OpenFrame-5F) |
+| Motors | [OpenMotor](https://github.com/OpenDrone-hw/OpenMotor) |
+| All-in-one boards | [OpenAIO](https://github.com/OpenDrone-hw/OpenAIO) · [OpenAIO-Whoop](https://github.com/OpenDrone-hw/OpenAIO-Whoop) |
+| Video and GPS | [OpenVTX](https://github.com/OpenDrone-hw/OpenVTX) · [OpenGPS](https://github.com/OpenDrone-hw/OpenGPS) |
+| Remote ID | [OpenRemoteID](https://github.com/OpenDrone-hw/OpenRemoteID) |
+| Accessories | [Charger](https://github.com/OpenDrone-hw/Charger) · [OpenLED](https://github.com/BinaryHippie/OpenLED) (community project) |
 
 ## Firmware
 
-If it ain't broke, don't fix it. The boards run
-[Betaflight](https://github.com/betaflight/betaflight),
-[AM32](https://github.com/am32-firmware/AM32) and
+OpenFC uses [Betaflight](https://github.com/betaflight/betaflight), OpenESC uses
+[AM32](https://github.com/am32-firmware/AM32) and OpenRX uses
 [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS).
-Our forks of those projects in this org carry the OpenDrone board targets and fixes.
+[Choose your OpenFC or OpenESC](https://opendrone.be/guides/flash) for setup instructions.
+
+## Contributing
+
+Start with the [contribution guide](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md).
+For a design change, name the model and revision so others can check the same files.
+
+### Shared
+
+| Repository | What you’ll find |
+|---|---|
+| [KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library) | Symbols, footprints and 3D models |
+| [hardware-template](https://github.com/OpenDrone-hw/hardware-template) | Starting files for a new board |
+| [OpenDrone-Fixtures](https://github.com/OpenDrone-hw/OpenDrone-Fixtures) | Test fixtures, flashing jigs and bench boards |
+| [OpenDrone-Brand](https://github.com/OpenDrone-hw/OpenDrone-Brand) | Logos, colours and usage guidelines |
+| [OpenDrone-Web](https://github.com/OpenDrone-hw/OpenDrone-Web) | The opendrone.be storefront |
+| [discord](https://github.com/OpenDrone-hw/discord) | Community server and bot |
 
 ## Licensing and certification
 
-Hardware is **CERN-OHL-S-2.0**: fork it, sell it, but publish your changes. Firmware keeps its upstream licence.
+See the [licensing guide](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#licensing) and the licence in each repository.
 
-OSHWA certified open source hardware: 
+The OSHWA directory lists
 [OpenFC-Lite](https://certification.oshwa.org/be000026.html),
 [OpenFC-Lite-Mini](https://certification.oshwa.org/be000027.html),
 [OpenESC-20x20](https://certification.oshwa.org/be000028.html),
@@ -80,15 +64,10 @@ OSHWA certified open source hardware:
 and OpenRX [Lite](https://certification.oshwa.org/be000030.html),
 [Lite-UFL](https://certification.oshwa.org/be000031.html),
 [Mono](https://certification.oshwa.org/be000032.html) and
-[Gemini](https://certification.oshwa.org/be000033.html).
-
-## Contributing
-
-How everything works, start to finish:
-[CONTRIBUTING](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md).
+[Gemini](https://certification.oshwa.org/be000033.html) as certified open source hardware.
 
 ---
 
 <p align="center">
-  <sub>OpenDrone is a product line of Incutec BV, Leuven, Belgium.</sub>
+  <sub>OpenDrone is an open hardware project by Incutec BV in Leuven, Belgium.</sub>
 </p>

@@ -1,9 +1,8 @@
-
 # Contributing to OpenDrone
 
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/v3sWmTcx3R)
 [![YouTube](https://img.shields.io/badge/YouTube-JustFPV-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@justfpv1432)
-[![Shop](https://img.shields.io/badge/Shop-opendrone.be-ffb700)](https://opendrone.be)
+[![Shop](https://img.shields.io/badge/Shop-opendrone.be-ffb700)](https://opendrone.be/products)
 [![Licence](https://img.shields.io/badge/Hardware-CERN--OHL--S--2.0-blue)](https://ohwr.org/cern_ohl_s_v2.txt)
 
 ---
@@ -13,49 +12,41 @@
   <img src="profile/incutec-onlight.svg" alt="incutec" width="150">
 </picture>
 
-A startup in Belgium. Incutec started OpenDrone, but
-the project is not owned by us: the designs are open and the direction belongs
-to the people.
+Incutec started OpenDrone in Belgium. The community develops the designs in
+public. Incutec handles sourcing, manufacturing, quality control, packing and
+shipping for the [shop](https://opendrone.be/products).
 
-Our intent is to sell the products of OpenDrone and use those profits to
+## How to contribute
 
-**A** &nbsp; Invest in development by ordering samples, testing, providing foundational hardware to build from
+- **Report a problem.** Find the [repository for your model](https://github.com/OpenDrone-hw/.github/blob/main/profile/README.md#hardware).
+  Search its issues first. Include the revision, what you tried, what you
+  expected and what happened. For help with an order, [contact support](https://opendrone.be/support).
+- **Review a design.** A question about a component or a correction to a drawing
+  can help as much as a patch. Link to the file so others can follow along.
+- **Propose a change.** Share it on [Discord](https://discord.gg/v3sWmTcx3R)
+  and check open pull requests before editing the same files as someone else.
 
-**B** &nbsp; Invest in manufacturing, detailed on [opendrone.be/production](https://opendrone.be/production)
+Fork the repository and work on a branch. This example uses OpenRX Mono.
 
-Incutec handles: production, quality control, sourcing parts, building supply
-chains, putting things in a box with accessories and shipping it, and the legal
-responsibility for a product sold.
+```sh
+gh repo fork OpenDrone-hw/OpenRX-Mono --clone
+cd OpenRX-Mono
+git submodule update --init
+git switch -c my-change
+```
 
-The company needs revenue, this is how it is different from code repositories.
-But if Incutec disappears tomorrow, OpenDrone lives on.
-
-## Why Contribute?
-
-The world of open source hardware is not short of people with good intentions, but it is constrained by chaos and complicated production. With open source software, if you want to use someone else's work, you just download it. With hardware, it is only after the download that the real work begins. This is why so many open source hardware projects end up as one-off designs nobody else can build on. That is something we want to change, and to prove it is possible, we made OpenDrone.
-
-We believe OpenDrone can be the pioneer that open source hardware needs, and show that it can be just as good as "traditional" commercial hardware, or better.
-
-An open source design means everyone can see and learn how something works, and eventually they can even contribute to making the product more suitable for themselves. That leads to a product people really want: by the people, for the people.
-
-And as an added bonus, the products are repairable by design. If you want an update, you can just collab with the community and build it yourself. And if we ever stop supporting a product, you are not left with dead hardware. The files are yours, and the community can keep it alive as long as people still care about it.
-
-Here at Incutec we believe that design files are not a trade secret worth keeping. Closed hardware does make money, we know that, but it makes money through lock-in, not because the schematic is a secret. Unless you are genuinely doing something state of the art, the design was never the hard part. We would rather earn it by making our hardware easy to build, easy to fix and easy to buy.
-
-So come work on it. Learn from the people already there, argue about problems in the open, stay close to the firmware devs. You get named for what you do. And your design might actually get built and sold on opendrone.be.
+Read the repository's `README.md` and `AGENTS.md` for the design and its checks.
+In your pull request, explain what changed, why, and how you checked it.
 
 ## Two kinds of designs
 
-| | Electronics | Mechanical |
-|---|---|---|
-| Authored in | KiCad | Onshape or FreeCAD, whichever the repo declares |
-| The Repository | The design itself | The CAD source, plus the exports suppliers get: STEP and drawings |
-| Version Control | git | git, or Onshape's own versions and branches |
-| Getting access | Fork the repo | Fork the repo. Onshape documents are by invite |
+- **Electronics.** Fork the project and edit its KiCad files on a branch.
+- **Mechanical.** Check the repository for the CAD source, STEP files and
+  drawings. FreeCAD files use Git. For Onshape, ask for an invitation and
+  work on a branch in the document.
 
-A repository holds design files only. Sourcing (suppliers, prices, quotes, RFQs, contacts) is handled by Incutec and never lives in OpenDrone repositories.
-
-New to the tools? Explore their documentation here.
+Keep supplier contacts, quotes and prices out of public repositories.
+Incutec handles sourcing.
 
 [![KiCad](https://img.shields.io/badge/KiCad-10-314CB0?logo=kicad&logoColor=white)](https://www.kicad.org/)
 [![KiCad docs](https://img.shields.io/badge/KiCad-documentation-314CB0)](https://docs.kicad.org/)
@@ -64,76 +55,39 @@ New to the tools? Explore their documentation here.
 [![Onshape](https://img.shields.io/badge/Onshape-CAD-1A1A1A)](https://www.onshape.com/)
 [![Onshape docs](https://img.shields.io/badge/Onshape-learning%20centre-1A1A1A)](https://learn.onshape.com/)
 
-The firmware is not ours but just like the hardware, it's Open Source. Here's the repos.
+The firmware projects have their own repositories.
 
 [![Betaflight](https://img.shields.io/badge/Betaflight-flight%20controller-E4002B)](https://github.com/betaflight/betaflight)
 [![AM32](https://img.shields.io/badge/AM32-ESC-00875A)](https://github.com/am32-firmware/AM32)
 [![ExpressLRS](https://img.shields.io/badge/ExpressLRS-radio%20link-6C3FC9)](https://github.com/ExpressLRS/ExpressLRS)
 
-## How to contribute
-
-You don't need permission. Have fun. Just communicate what you're up to. We trust
-in the idea that this will stabilise in a feedback loop where designs are iterated on
-and developed in a democratic, distributed way. If you see something you think you can improve, do it!
-
-**1. Say it on Discord.** What you want to change. Someone may
-already be on it, might have experience or good ideas.
-
-**2. Fork it and change it.**
-
-```sh
-gh repo fork OpenDrone-hw/<repo> --clone   # your own copy, cloned locally
-cd <repo>
-git checkout -b my-change                  # work on a branch, not on main
-```
-
-**3. Open a pull request.** Say what you changed and why.
-
-**4. Someone reviews it.** Please discuss issues openly in the right discord channel. Someone else might be able to help.
-
-You do not have to design anything to be useful here. Reading a schematic and asking
-"why is this pull-up 10k" is a real contribution.
-
 ---
 
 # The life of a project
 
-Every repo starts as a copy of
-[hardware-template](https://github.com/OpenDrone-hw/hardware-template)
+The `status-*` topic describes the design. The [roadmap](https://opendrone.be/roadmap)
+shows the stages. For prices and availability, check the exact model in the
+[shop](https://opendrone.be/products).
 
-What changes is how much of it is real, and the `status-*` topic says
-how far along that is. It drives the roadmap on opendrone.be, and more: see
-[What opendrone.be reads from a repo](#what-opendronebe-reads-from-a-repo).
+| Stage | What you can help with |
+|---|---|
+| [Planned](#1-planned) | Compare requirements and parts |
+| [In progress](#2-in-progress) | Review drawings and schematics |
+| [Alpha](#3-alpha) | Test prototypes and report issues |
+| [Beta](#4-beta) | Share findings from the first production batch |
+| [Launched](#5-launched) | Document fixes and propose revisions |
 
-| | Stage | Buyable | What is real | What it needs |
-|---|---|---|---|---|
-| 1 | [Planned](#1-planned) | no | The specification | Research, parts, opinions |
-| 2 | [In progress](#2-in-progress) | no | The design | Drawing, review |
-| 3 | [Alpha](#3-alpha) | preorder only | The board | Flying it, breaking it |
-| 4 | [Beta](#4-beta) | yes, first batch | The product | Reports from real use |
-| 5 | [Launched](#5-launched) | yes | All of it | Revisions |
-
-> [!NOTE]
-> Moving status is generally reserved for Admins or members of the Incutec team
-> as it has an impact on the OpenDrone.be website.
+Admins and the Incutec team manage the project topics.
 
 ## 1. Planned
 
-No design exists yet. The README records the current specification and its
-supporting evidence; discussion happens on Discord.
+Use `README.md` to explain the problem, design constraints and evidence for
+each decision. Keep contributor instructions in `AGENTS.md`. Put teardowns,
+comparisons and candidate parts in `research/` if you have them.
 
-`README.md` states what the project is, why it exists, its constraints and the
-decisions supported by current evidence. `AGENTS.md` gives contributors a
-concise one-view repository brief without assignments or speculative tasks.
-A `research/` folder may collect inspiration: competing products,
-teardowns, candidate parts. 
-
-**Proposing one.** Anyone can. Say it on Discord with a paragraph of what and
-why; if it holds up, an admin creates the repo and you write the README, or you
-write it in a repo under your own account and it is transferred into the
-organisation. A planned repo is on the roadmap and the vote ballot once it has
-an entry on the site, see
-[What opendrone.be reads from a repo](#what-opendronebe-reads-from-a-repo).
+**Propose a project.** Describe what you want to build and why on Discord.
+If you have a design or research to share, link it there. Ask an admin about
+adding the project to the [roadmap](https://opendrone.be/roadmap).
 
 <details>
 <summary>Starting a new product repo</summary>
@@ -143,10 +97,10 @@ an entry on the site, see
 2. Clone it with `git clone --recurse-submodules`. The template carries the
    shared library as the submodule `hardware/KiCad-Library`, see
    [Parts](#parts-reduce-reuse-recycle).
-3. Write the specification into `README.md`. The template README is the
-   planned-stage skeleton: fill the brackets, keep the section order.
-4. Fill `AGENTS.md` with verified repository facts. Omit sections that do not
-   yet apply; do not add assignments, TODOs or speculative decisions.
+3. Replace the bracketed fields in the template `README.md` with your
+   specification. Keep the section order.
+4. Fill `AGENTS.md` with verified facts about the repository. Omit sections
+   that do not apply. Keep assignments and proposed changes in issues.
 5. `gh repo edit OpenDrone-hw/<repo> --add-topic status-planned` (admin), and
    the shared topics `open-hardware`, `kicad` (or `cad`), plus one for the
    product kind: `esc`, `flight-controller`, `receiver`, `vtx`, `remote-id`,
@@ -160,12 +114,11 @@ an entry on the site, see
 
 ## 2. In progress
 
-The design is being drawn. Prototypes may be ordered. Schematics may change.
+Review the draft design with its author before editing it.
 
 > [!IMPORTANT]
-> KiCad files cannot be merged. 
-> If two people edit the same `.kicad_pcb`, one of them loses their work.
-> That's why communication is so important. We think Discord is the right platform for this.
+> Coordinate board edits on Discord. Concurrent changes to the same
+> `.kicad_pcb` file are difficult to merge safely.
 
 ### Don't start from nothing
 
@@ -177,8 +130,8 @@ The design is being drawn. Prototypes may be ordered. Schematics may change.
 | Lib tables | Project-local, `${KIPRJMOD}` relative | Portable paths. Global libraries are never used |
 | Shared library | Submodule `hardware/KiCad-Library`, nickname `OpenDrone` | The manufactured-parts catalogue, including exact component PDFs. Its 3D and datasheet paths resolve through the project text variable `OPENDRONE_LIB` |
 
-`.kicad_dru` holds custom rules only: for example ESCs run 2 oz outer
-copper and need 0.16 mm clearance and track width on the outer copper layers.
+Use `.kicad_dru` for custom rules. Check the board's stackup before reusing
+clearance or track width rules from another project.
 
 ### Parts: Reduce, !Reuse!, Recycle?
 
@@ -267,7 +220,9 @@ Read about OpenDrone's longer-term
     └── tools/         # board-specific scripts only
 ```
 
-**Mechanical.** Example: OpenFrame. One directory per size or variant, holding the CAD source, the STEP files and the drawings. 
+**Mechanical.** [OpenFrame-3F](https://github.com/OpenDrone-hw/OpenFrame-3F) and
+[OpenFrame-5F](https://github.com/OpenDrone-hw/OpenFrame-5F) have separate repositories.
+Start with the README for your frame size and revision.
 
 **Fixtures, jigs and test boards** go in
 [OpenDrone-Fixtures](https://github.com/OpenDrone-hw/OpenDrone-Fixtures).
@@ -292,80 +247,43 @@ dumps, and vendor-specific agent files.
 
 ## 3. Alpha
 
-Produced. In community testing with testers and firmware maintainers.
-The product page may offer it as a preorder; preorders ship in production
-batches with the ship-by date shown at checkout. Ask for a sample if
-you'd like to help test.
-
-`images/` gets real renders and the
-repo gets its first `rev*` tag with the fab set and STEP attached. Its parts join
-the shared library, having survived a production run.
-
-Somewhere between alpha and beta a board gets a video on
-[JustFPV](https://www.youtube.com/@justfpv1432): what it is, how it works in a fun 
-educational manner. If you designed part of it, you are named for it or featured, depending on what you'd like.
-
-One board revision is one tag and one GitHub release. The OpenDrone procedure
-and approved-finding policy are in
-[RELEASES.md](https://github.com/OpenDrone-hw/.github/blob/main/RELEASES.md).
-
-**Moves on when the design is settled, tested and reviewed enough to sell.**
+Community testers and firmware maintainers try the prototypes.
+When reporting a test result, include the hardware revision, firmware version
+and enough detail for someone else to repeat it.
 
 ## 4. Beta
 
-On sale, first production batch.
-
-The repo is complete by now: `README.md` reads as a product page, `AGENTS.md`
-describes the board that is actually in the box. 
-
-**Moves on when the design stops changing between batches.**
+The first production batch gives builders a chance to check the instructions
+against the parts in hand. If something differs, include a photo or point to
+the step that needs correcting.
 
 ## 5. Launched
 
-Buyable, design will not change. A change from here is a new product.
+The design is stable. Report issues against the revision you have so others
+can tell which units are affected.
 
 ---
 
 # What opendrone.be reads from a repository
 
-The website is a mirror of the repos. Edit the
-fact here and the product page follows.
+The roadmap uses repository topics to group designs by stage. Keep the README
+clear for people who follow a roadmap link straight to the repository.
 
-| Fact | Where it lives in the repo | How the site gets it |
-|---|---|---|
-| Status | The `status-*` topic | Fetched live: roadmap column, whether the page shows a price, and the README status badge itself (`opendrone.be/api/status/<Repo>.json`, a shields.io endpoint) |
-| Product page | The repo's `homepage` field | `https://opendrone.be/products/<handle>`; several repos may share one page |
-| Specifications | The first two-column table under `## Specifications` in `README.md` | Imported by `sync:specs` at release step 9. Plain ASCII, one fact per row: `2-6S`, `20 x 20 mm`, `4x DShot`; the site sets the marks. |
-| Downloads | Release assets, named `<Repo>-<rev>-fab.zip`, `<Repo>-<rev>.step`, `<Repo>-<rev>-schematic.pdf` | Imported by `sync:downloads` when the downloads chapter is switched on |
-| Provenance | Commits and contributors | Fetched live: latest commit, the contributors chapter on the product page |
+Keep the `## Specifications` heading in a board README. The site imports the
+first two-column table below it. Use plain ASCII and one fact per row.
+Several models can share a product page, so name the model when reporting
+a discrepancy in [OpenDrone-Web](https://github.com/OpenDrone-hw/OpenDrone-Web/issues).
 
-A repo is on the roadmap, and on the vote ballot, once it has an entry in
-[OpenDrone-Web](https://github.com/OpenDrone-hw/OpenDrone-Web):
-`app/lib/roadmap-data.ts` for the structure and `content/copy/roadmap.json`
-for its name and one-line note. That list is hand-maintained by admins; the
-five facts above are read from the repo from then on. Before alpha the roadmap
-card links to the repo, so the README is what a visitor lands on. The status
-badge needs no entry: it fetches any public OpenDrone-hw repo directly.
-
-Renders, teardown art and schematic viewers are exported from the KiCad files
-by the release procedure. Everything else on a product
-page (intros, pin call-outs, what is in the box) is editorial and lives on the
-site.
-
-Keep the `## Specifications` heading and the table shape when restructuring a
-README.
-
----
+For the files that belong with a hardware revision, see the
+[release guide](https://github.com/OpenDrone-hw/.github/blob/main/RELEASES.md).
 
 # Who can change what
 
-| Role | How you get it | What it lets you do |
-|---|---|---|
-| **Anyone** | A GitHub account | Open issues, open pull requests from a fork, review anyone's pull request, argue on Discord. |
-| **Contributor** | One merged pull request | Named in the contributors chapter of the product page. How you work does not change. |
-| **Board maintainer(s)** | Named in that repo's `AGENTS.md`| You hold the board. You approve or refuse design changes to it, decide what constitutes a revision. |
-| **Organisation member** | Invitation, after sustained contribution. | Push branches directly instead of working from a fork |
-| **Admin** | Incutec Staff | Releases, fab orders, secrets, org settings. Anything with money or legal exposure attached. |
+- **Anyone with a GitHub account** can open issues, send pull requests from a
+  fork and review changes. A merged contribution leaves your access unchanged.
+- **Board maintainers** review design changes and decide what constitutes a revision.
+- **Organisation members** join by invitation and can push branches directly.
+- **Incutec admins** handle production orders, releases and organisation settings.
 
 # AI usage
 
