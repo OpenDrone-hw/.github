@@ -39,9 +39,9 @@ shipped.
 
 | Product | Firmware | Target | Customer tool | Set at flashing |
 |---|---|---|---|---|
-| OpenFC | Betaflight release | manufacturer `ODRO` in [betaflight/config](https://github.com/betaflight/config) | [Betaflight App](https://app.betaflight.com) | nothing |
+| OpenFC | Betaflight release | manufacturer `ODRO` in [betaflight/config](https://github.com/betaflight/config); per board: [opendrone.be/guides/flash](https://opendrone.be/guides/flash) | [Betaflight App](https://app.betaflight.com) | nothing |
 | OpenRX | ExpressLRS release | vendor `opendrone`, kept in [OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware) and copied to [our ExpressLRS-targets fork](https://github.com/OpenDrone-hw/ExpressLRS-targets) for builds; not in the upstream [ExpressLRS/targets](https://github.com/ExpressLRS/targets) | [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator) | regulatory domain FCC (915 MHz and 2.4 GHz ISM); no binding phrase |
-| OpenESC | AM32 release | 20x20 `OPENESC_20_F421`, 30x30 `OPENESC_30_F421` (from 2.22; same settings, other name). What a board shipped with: its README | [am32.ca](https://am32.ca) | nothing |
+| OpenESC | AM32 release | per board: [opendrone.be/guides/flash](https://opendrone.be/guides/flash) | [am32.ca](https://am32.ca) | nothing |
 
 A target that is not yet in an upstream release ships as that release's tag
 built with the board's target files and no other change. A fix the board needs
