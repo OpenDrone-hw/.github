@@ -1,0 +1,16 @@
+name: Change or wish
+description: Something you would like different in a next revision.
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What you are building, and what gets in the way today.
+    validations:
+      required: true

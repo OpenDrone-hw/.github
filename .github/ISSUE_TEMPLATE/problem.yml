@@ -1,0 +1,47 @@
+name: Problem
+description: Something does not work, broke, or does not fit.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Leave out your name, address and order number.
+        Smoke, fire or a burnt part: unplug the battery and do not power it again.
+  - type: input
+    id: revision
+    attributes:
+      label: Board or frame revision
+      description: Printed on the board, for example REV3.3. Write "no marking" if there is none.
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware and version
+      description: The file name you flashed, or the output of `version` in the Betaflight CLI. Write "as shipped" or "none" if that is the case.
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What happens
+      description: What you did, what you expected and what you saw. Photos help.
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      description: Battery (cells), motors, and what is connected to the board.
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you already tried
+  - type: dropdown
+    id: safety
+    attributes:
+      label: Did anything burn, smoke, or hurt someone, or did you lose control in flight?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
