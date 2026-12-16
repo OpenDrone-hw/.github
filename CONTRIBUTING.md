@@ -411,11 +411,11 @@ what they saw to the same issue.
 
 | On the issue | Means |
 |---|---|
-| `known-issue` | Owners hit this |
+| `known-issue` | A problem in something people already have. A wish does not get it |
 | `next-revision` | Planned change, listed on [opendrone.be/changes](https://opendrone.be/changes) |
 | `S1` | Safety: fire, smoke, burnt part, injury or loss of control |
-| `S2` | Does not work, or breaks in normal use |
-| `S3` | Fit, finish, missing part, unclear guide, or a fault with a workaround |
+| `S2` | Does not work, cannot be fitted, or breaks in normal use |
+| `S3` | Rough fit or finish, missing part, unclear guide, or one function fails while the rest works |
 | `S4` | Wish |
 | Milestone, such as `rev3.4` | The revision that gets the fix |
 | Closed, with a comment "Check passed: ..." | The fix is in the files and was checked |
