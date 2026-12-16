@@ -403,3 +403,20 @@ Discord first: https://discord.gg/v3sWmTcx3R
 
 A GitHub issue on the relevant repo works too, and is the right place for
 anything that should be findable later.
+
+# How a problem gets fixed
+
+One issue per problem, on the repository of the product. Others who hit it add
+what they saw to the same issue.
+
+| On the issue | Means |
+|---|---|
+| `known-issue` | Owners hit this |
+| `next-revision` | Planned change, listed on [opendrone.be/changes](https://opendrone.be/changes) |
+| `S1` | Safety: fire, smoke, burnt part, injury or loss of control |
+| `S2` | Does not work, or breaks in normal use |
+| `S3` | Fit, finish, missing part, unclear guide, or a fault with a workaround |
+| `S4` | Wish |
+| Milestone, such as `rev3.4` | The revision that gets the fix |
+| Closed, with a comment "Check passed: ..." | The fix is in the files and was checked |
+| Milestone closed | That revision is on sale |
