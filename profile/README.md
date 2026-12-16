@@ -28,19 +28,26 @@ Hardware is CERN-OHL-S-2.0. Status is the `status-*` topic on each repository, t
 | [OpenFC-Lite-Mini](https://github.com/OpenDrone-hw/OpenFC-Lite-Mini) | Betaflight flight controller, RP2354A, 20x20 mm, 3-6S | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFC-Lite-Mini.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenESC-30x30](https://github.com/OpenDrone-hw/OpenESC-30x30) | 4-in-1 AM32 ESC, 30.5x30.5 mm, 2-8S | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenESC-30x30.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenESC-20x20](https://github.com/OpenDrone-hw/OpenESC-20x20) | 4-in-1 AM32 ESC, 20x20 mm, 2-6S | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenESC-20x20.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenRX-Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) | 2.4 GHz ExpressLRS receiver, ceramic antenna | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Lite.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenRX-Lite-UFL](https://github.com/OpenDrone-hw/OpenRX-Lite-UFL) | 2.4 GHz ExpressLRS receiver, U.FL antenna | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Lite-UFL.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenRX-Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) | Dual-band ExpressLRS receiver, one LR1121 radio, one U.FL antenna | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Mono.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) | Dual-radio, dual-band ExpressLRS receiver for Gemini and Xrossband | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Gemini.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenFrame-3F](https://github.com/OpenDrone-hw/OpenFrame-3F) | CNC carbon fibre freestyle frame, 3" | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-3F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenFrame-5F](https://github.com/OpenDrone-hw/OpenFrame-5F) | CNC carbon fibre freestyle frame, 5" | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-5F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenMotor](https://github.com/OpenDrone-hw/OpenMotor) | OEM brushless motors | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenMotor.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
+
+### Not in production
+
+Incutec does not make these versions. The designs stay open source.
+
+| Repo | What it is | Status |
+|---|---|---|
+| [OpenRX-Lite](https://github.com/OpenDrone-hw/OpenRX-Lite) | 2.4 GHz ExpressLRS receiver, ceramic antenna | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Lite.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
+| [OpenRX-Gemini](https://github.com/OpenDrone-hw/OpenRX-Gemini) | Dual-radio, dual-band ExpressLRS receiver for Gemini and Xrossband | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Gemini.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 
 ### Designs in progress, not sold
 
 | Repo | What it is | Status |
 |---|---|---|
-| [OpenAIO](https://github.com/OpenDrone-hw/OpenAIO) | Open-source AIO for 2-6S toothpick quads: flight controller, 4-in-1 AM32 ESC and ExpressLRS receiver, 25.5x25.5 mm | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenAIO.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
+| [OpenAIO](https://github.com/OpenDrone-hw/OpenAIO) | Open-source AIO for 3-6S toothpick quads: flight controller, 4-in-1 AM32 ESC and ExpressLRS receiver, 25.5x25.5 mm | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenAIO.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenAIO-Whoop](https://github.com/OpenDrone-hw/OpenAIO-Whoop) | 1S whoop AIO: flight controller, 4-channel brushless ESC, ExpressLRS receiver and analog VTX, 25.5x25.5 mm | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenAIO-Whoop.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenVTX](https://github.com/OpenDrone-hw/OpenVTX) | Open-source 5.8 GHz analog video transmitter with software-defined OSD (RTC6705, STM32G4). Early stage, no schematic yet | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenVTX.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenRemoteID](https://github.com/OpenDrone-hw/OpenRemoteID) | Open hardware concept for a standalone Remote ID module: ESP32-C3 plus GNSS receiver. Incomplete, not a compliant product | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRemoteID.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |

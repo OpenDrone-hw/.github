@@ -103,7 +103,7 @@ Every repo starts as a copy of
 
 What changes is how much of it is real, and the `status-*` topic says
 how far along that is. It drives the roadmap on opendrone.be, and more: see
-[What opendrone.be reads from a repo](#what-opendronebe-reads-from-a-repo).
+[What opendrone.be reads from a repo](#what-opendronebe-reads-from-a-repository).
 
 | | Stage | Buyable | What is real | What it needs |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ why; if it holds up, an admin creates the repo and you write the README, or you
 write it in a repo under your own account and it is transferred into the
 organisation. A planned repo is on the roadmap and the vote ballot once it has
 an entry on the site, see
-[What opendrone.be reads from a repo](#what-opendronebe-reads-from-a-repo).
+[What opendrone.be reads from a repo](#what-opendronebe-reads-from-a-repository).
 
 <details>
 <summary>Starting a new product repo</summary>
@@ -241,9 +241,8 @@ Read about OpenDrone's longer-term
 
 | File | Audience | Contains |
 |---|---|---|
-| `README.md` | Consumers, curious learners | Renders, one paragraph, where it sits in the product line, what it does and basic specifications |
+| `README.md` | Consumers, curious learners | Renders, one paragraph, where it sits in the product line, what it does, basic specifications and how to flash it |
 | `AGENTS.md` | Developers or agents | Architecture, key parts, power, connectors, layout constraints, revisions. |
-| `FLASHING.md` | A user at the bench | How to flash this product. |
 | `CONTRIBUTING.md` | A contributor | A stub pointing here. |
 | `LICENSE` | Everyone | CERN-OHL-S-2.0, identical across repos. |
 
@@ -298,8 +297,9 @@ batches with the ship-by date shown at checkout. Ask for a sample if
 you'd like to help test.
 
 `images/` gets real renders and the
-repo gets its first `rev*` tag with the fab set and STEP attached. Its parts join
-the shared library, having survived a production run.
+repo gets its first `rev*` tag with the schematic PDF and STEP attached.
+Production fab sets are not published. Its parts join the shared library,
+having survived a production run.
 
 Somewhere between alpha and beta a board gets a video on
 [JustFPV](https://www.youtube.com/@justfpv1432): what it is, how it works in a fun 
@@ -328,15 +328,15 @@ Buyable, design will not change. A change from here is a new product.
 
 # What opendrone.be reads from a repository
 
-The website is a mirror of the repos. Edit the
-fact here and the product page follows.
+The website reads these facts from the repos. A maintainer runs the imports
+for specifications and downloads.
 
 | Fact | Where it lives in the repo | How the site gets it |
 |---|---|---|
 | Status | The `status-*` topic | Fetched live: roadmap column, whether the page shows a price, and the README status badge itself (`opendrone.be/api/status/<Repo>.json`, a shields.io endpoint) |
 | Product page | The repo's `homepage` field | `https://opendrone.be/products/<handle>`; several repos may share one page |
 | Specifications | The first two-column table under `## Specifications` in `README.md` | Imported by `sync:specs` at release step 9. Plain ASCII, one fact per row: `2-6S`, `20 x 20 mm`, `4x DShot`; the site sets the marks. |
-| Downloads | Release assets, named `<Repo>-<rev>-fab.zip`, `<Repo>-<rev>.step`, `<Repo>-<rev>-schematic.pdf` | Imported by `sync:downloads` when the downloads chapter is switched on |
+| Downloads | Release assets, named `<Repo>-<rev>.step`, `<Repo>-<rev>-schematic.pdf` | Imported by `sync:downloads` when the downloads chapter is switched on |
 | Provenance | Commits and contributors | Fetched live: latest commit, the contributors chapter on the product page |
 
 A repo is on the roadmap, and on the vote ballot, once it has an entry in
