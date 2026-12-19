@@ -32,21 +32,8 @@ These are preparation steps, not publication or production authorization.
 
 ## Firmware
 
-A board ships with the firmware a customer gets from the upstream project's
-own tool: the unmodified release build for the board's target, with the
-target's defaults. Updating through that tool gives the customer what was
-shipped.
-
-| Product | Firmware | Target | Customer tool | Set at flashing |
-|---|---|---|---|---|
-| OpenFC | Betaflight release | manufacturer `ODRO` in [betaflight/config](https://github.com/betaflight/config); per board: [opendrone.be/guides/flash](https://opendrone.be/guides/flash) | [Betaflight App](https://app.betaflight.com) | nothing |
-| OpenRX | ExpressLRS release | vendor `opendrone`, kept in [OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware) and copied to [our ExpressLRS-targets fork](https://github.com/OpenDrone-hw/ExpressLRS-targets) for builds; not in the upstream [ExpressLRS/targets](https://github.com/ExpressLRS/targets) | [ExpressLRS Configurator](https://github.com/ExpressLRS/ExpressLRS-Configurator) | regulatory domain FCC (915 MHz and 2.4 GHz ISM); no binding phrase |
-| OpenESC | AM32 release | per board: [opendrone.be/guides/flash](https://opendrone.be/guides/flash) | [am32.ca](https://am32.ca) | nothing |
-
-A target that is not yet in an upstream release ships as that release's tag
-built with the board's target files and no other change. A fix the board needs
-goes upstream and ships with the release that contains it. Production test
-records the exact build flashed onto each batch.
+Which firmware each board ships with, which file and how to update it:
+[opendrone.be/guides/flash](https://opendrone.be/guides/flash).
 
 Radio certification testing uses a separate laboratory build with test modes,
 such as continuous transmit on a fixed channel. It never ships.

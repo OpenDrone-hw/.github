@@ -49,10 +49,10 @@ Incutec does not make these versions. The designs stay open source.
 |---|---|---|
 | [OpenAIO](https://github.com/OpenDrone-hw/OpenAIO) | Open-source AIO for 3-6S toothpick quads: flight controller, 4-in-1 AM32 ESC and ExpressLRS receiver, 25.5x25.5 mm | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenAIO.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenAIO-Whoop](https://github.com/OpenDrone-hw/OpenAIO-Whoop) | 1S whoop AIO: flight controller, 4-channel brushless ESC, ExpressLRS receiver and analog VTX, 25.5x25.5 mm | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenAIO-Whoop.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenVTX](https://github.com/OpenDrone-hw/OpenVTX) | Open-source 5.8 GHz analog video transmitter with software-defined OSD (RTC6705, STM32G4). Early stage, no schematic yet | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenVTX.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenRemoteID](https://github.com/OpenDrone-hw/OpenRemoteID) | Open hardware concept for a standalone Remote ID module: ESP32-C3 plus GNSS receiver. Incomplete, not a compliant product | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRemoteID.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [Charger](https://github.com/OpenDrone-hw/Charger) | Distributed USB-C LiPo charger for FPV packs. Specification only | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/Charger.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenGPS](https://github.com/OpenDrone-hw/OpenGPS) | GPS board. Planned, no design yet, help wanted | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenGPS.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
+| [OpenVTX](https://github.com/OpenDrone-hw/OpenVTX) | Open-source 5.8 GHz analog video transmitter with software-defined OSD (RTC6705, STM32G4) | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenVTX.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
+| [OpenRemoteID](https://github.com/OpenDrone-hw/OpenRemoteID) | Open hardware concept for a standalone Remote ID module: ESP32-C3 plus GNSS receiver. Not a compliant product | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRemoteID.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
+| [Charger](https://github.com/OpenDrone-hw/Charger) | Distributed USB-C LiPo charger for FPV packs | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/Charger.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
+| [OpenGPS](https://github.com/OpenDrone-hw/OpenGPS) | GPS board | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenGPS.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenLED](https://github.com/BinaryHippie/OpenLED) | Arm LED board, 4x WS2812B. Lives in a contributor's account, not the org. CERN-OHL-S-2.0 | planned |
 
 ### Shared
@@ -73,7 +73,7 @@ If it ain't broke, don't fix it. The boards run
 [Betaflight](https://github.com/betaflight/betaflight),
 [AM32](https://github.com/am32-firmware/AM32) and
 [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS).
-Our forks of those projects in this org carry the OpenDrone board targets and fixes.
+Which build each board ships with: [opendrone.be/guides/flash](https://opendrone.be/guides/flash).
 
 ## Licensing and certification
 
