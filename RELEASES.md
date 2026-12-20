@@ -26,7 +26,10 @@ preparation must then:
 2. Block missing or invalid 3D models that affect export.
 3. Generate and check the fabrication set.
 4. Export the board STEP model.
-5. Export the schematic PDF.
+5. Export the schematic PDF with
+   `kicad-cli sch export pdf --exclude-pdf-property-popups`. Without that flag
+   the PDF links every symbol field, including the local datasheet paths of
+   the machine that exported it.
 
 These are preparation steps, not publication or production authorization.
 
