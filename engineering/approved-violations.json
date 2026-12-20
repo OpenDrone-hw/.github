@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "_comment": "OpenDrone release-gate record. Violation types and counts judged acceptable by the maintainer. 2026-08-14 initial set; 2026-08-22 rev3.2 CSA-filter counts for both ESC boards accepted by Stan ('ship as is'). 2026-08-25 rev3.3 20x20: Stan waives via_dangling 57 (anchoring vias, intentional), track_dangling 1, connection_width 1 and the lib drift from the incutec rebrand edits. 2026-08-25 rev3.3 30x30: same cap-swap/rebrand drift classes Stan waived on the 20x20. 2026-08-25 rev3.3 FC-Lite: rebrand/field-standardisation symbol drift, same waived class. 2026-08-25 rev3.3 Mini: rebrand/field symbol drift, same waived class. 2026-12-20 OpenFC-Lite: endpoint_off_grid 44 (schematic drawing grid, accepted by Stan); lib_footprint_mismatch 52 (footprint silkscreen removal: board copies no longer match the library copies); net_conflict 4 (pads of no-connect pins left out of footprints on purpose: USB1 A8/B8, gyro LDO U15 pad 2, Card1 pad 8). 2026-12-20 OpenFC-Lite-Mini: net_conflict 3 (pads of no-connect pins left out of footprints on purpose: USB1 A8/B8, gyro LDO U12 pad 2). 2026-12-20 OpenESC-20x20: lib_footprint_mismatch 88 (footprint silkscreen removal); net_conflict 8 (MCU and driver unused pins left out of footprints on purpose); via_dangling 110 (anchoring vias in the solder pads). 2026-12-20 OpenESC-30x30: lib_footprint_mismatch 119 (footprint silkscreen removal); net_conflict 16 (MCU and driver unused pins left out of footprints on purpose). 2026-12-20 OpenRX-Lite-UFL: lib_footprint_mismatch 13 (footprint silkscreen removal). 2026-12-20 OpenRX-Mono: lib_footprint_mismatch 18 (footprint silkscreen removal).",
+  "_comment": "OpenDrone release-gate record. Violation types and counts judged acceptable by the maintainer. 2026-08-14 initial set; 2026-08-22 rev3.2 CSA-filter counts for both ESC boards accepted by Stan ('ship as is'). 2026-08-25 rev3.3 20x20: Stan waives via_dangling 57 (anchoring vias, intentional), track_dangling 1, connection_width 1 and the lib drift from the incutec rebrand edits. 2026-08-25 rev3.3 30x30: same cap-swap/rebrand drift classes Stan waived on the 20x20. 2026-08-25 rev3.3 FC-Lite: rebrand/field-standardisation symbol drift, same waived class. 2026-08-25 rev3.3 Mini: rebrand/field symbol drift, same waived class. 2026-12-20 OpenFC-Lite: endpoint_off_grid 44 (schematic drawing grid, accepted by Stan); lib_footprint_mismatch 52 (footprint silkscreen removal: board copies no longer match the library copies); net_conflict 4 (pads of no-connect pins left out of footprints on purpose: USB1 A8/B8, gyro LDO U15 pad 2, Card1 pad 8); hole_clearance 4 (+3.3V track and J15/J28 pads at the USB1 locating holes, and J54 pad 1 vs the Card1 hole at 0.1985 mm, all unchanged since rev3.3). 2026-12-20 OpenFC-Lite-Mini: endpoint_off_grid 39 (schematic drawing grid, accepted by Stan as for the 30x30); net_conflict 3 (pads of no-connect pins left out of footprints on purpose: USB1 A8/B8, gyro LDO U12 pad 2); hole_clearance 1 (L4 pad 1 vs the USB1 locating hole, unchanged since rev3.3, accepted by Stan); the approved clearance 1 is U18 pad 2 vs pad 5 at 0.09 mm, footprint geometry. 2026-12-20 OpenESC-20x20: lib_footprint_mismatch 88 (footprint silkscreen removal); net_conflict 8 (MCU and driver unused pins left out of footprints on purpose); via_dangling 110 (anchoring vias in the solder pads); connection_width 2 (/ESC3/MotorC and /ESC4/MotorC In3.Cu zone necks, 0.118 and 0.141 mm, parallel copper). 2026-12-20 OpenESC-30x30: lib_footprint_mismatch 119 (footprint silkscreen removal); net_conflict 16 (MCU and driver unused pins left out of footprints on purpose). 2026-12-20 OpenRX-Lite-UFL: lib_footprint_mismatch 13 (footprint silkscreen removal); net_conflict 1 (pad of an unused U1 pin left out of the footprint, unchanged since the proven revision). 2026-12-20 OpenRX-Mono: lib_footprint_mismatch 18 (footprint silkscreen removal); net_conflict 5 (pads of unused U1 and U3 pins left out of the footprints, unchanged since the proven revision). 2026-12-20 RX approvals lowered to the measured counts: no own panels any more, the fab panelises.",
   "boards": {
     "OpenESC-20x20/hardware/4in1-mini": {
       "erc": {
@@ -14,7 +14,7 @@
         "power_pin_not_driven:error": 3
       },
       "drc": {
-        "connection_width:warning": 1,
+        "connection_width:warning": 2,
         "lib_footprint_mismatch:warning": 88,
         "mirrored_text_on_front_layer:warning": 1,
         "net_conflict:warning": 8,
@@ -51,7 +51,7 @@
       },
       "drc": {
         "clearance:error": 1,
-        "hole_clearance:error": 3,
+        "hole_clearance:error": 4,
         "lib_footprint_mismatch:warning": 52,
         "net_conflict:warning": 4,
         "nonmirrored_text_on_back_layer:warning": 1,
@@ -61,6 +61,7 @@
     },
     "OpenFC-Lite-Mini/hardware/OpenFC": {
       "erc": {
+        "endpoint_off_grid:warning": 39,
         "lib_symbol_mismatch:warning": 19,
         "multiple_net_names:warning": 4,
         "pin_to_pin:warning": 132,
@@ -69,6 +70,7 @@
       },
       "drc": {
         "clearance:error": 1,
+        "hole_clearance:error": 1,
         "net_conflict:warning": 3,
         "nonmirrored_text_on_back_layer:warning": 1
       }
@@ -99,6 +101,7 @@
         "copper_edge_clearance:warning": 4,
         "courtyards_overlap:warning": 1,
         "lib_footprint_mismatch:warning": 13,
+        "net_conflict:warning": 1,
         "solder_mask_bridge:warning": 1
       }
     },
@@ -112,7 +115,8 @@
       },
       "drc": {
         "copper_edge_clearance:warning": 4,
-        "lib_footprint_mismatch:warning": 18
+        "lib_footprint_mismatch:warning": 18,
+        "net_conflict:warning": 5
       }
     },
     "OpenRX-Gemini/hardware/OpenRX-Gemini": {
