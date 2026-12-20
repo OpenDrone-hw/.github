@@ -1,9 +1,9 @@
 {
   "_README": [
-    "Internal OpenDrone 3D model placement corrections, applied by apply_models.py --fixes.",
+    "OpenDrone 3D model placement corrections, written into the footprints.",
     "One entry per (footprint, model) pair that needs a transform the library",
     "does not carry. Values are ABSOLUTE, not deltas, so the file is the state",
-    "and a re-run is a no-op. apply_models.py --audit finds candidates.",
+    "and applying it again changes nothing.",
     "",
     "footprint: regex matched against the footprint name (library nickname",
     "  dropped). model: regex matched against the model file basename. Both",
@@ -35,7 +35,7 @@
       "model": "^T?SOT-23-6$",
       "rotation": [0, 0, -90],
       "offset": [0, 0, 0],
-      "reason": "Pads run along X (pad 1 at -0.95, +1.15); the stock model is Y-long. -90 maps stock pad 1 (-1.1375, -0.95) onto this footprint's. Boards: OpenFC-Lite U6/U16 and OpenFC-Lite-Mini, the LMR51635 bucks."
+      "reason": "Pads run along X (pad 1 at -0.95, +1.15); the stock model is Y-long. -90 maps stock pad 1 (-1.1375, -0.95) onto this footprint's. Boards: OpenFC-Lite U6/U16 (LMR51635 bucks, SOT-23-6 model) and OpenFC-Lite-Mini U3/U4 (LMR51430 bucks, TSOT-23-6 model, LS2.9 variant)."
     },
     {
       "footprint": "^SOT-23-6_L2\\.9-W1\\.6-P0\\.95-LS2\\.8-BR$",
@@ -49,7 +49,7 @@
       "model": "^SOT-23-5$",
       "rotation": [0, 0, -90],
       "offset": [0, 0, 0],
-      "reason": "Pads along X, stock model Y-long, same as the SOT-23-6 -BL case. Library only today, no board places it, fixed so the next one to place it is right."
+      "reason": "Pads along X, stock model Y-long, same as the SOT-23-6 -BL case. Kept so a board that places this footprint gets the model the right way round."
     },
     {
       "footprint": "^SOT-23-5_L3\\.0-W1\\.7-P0\\.95-LS2\\.8-BR$",
