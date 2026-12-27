@@ -32,7 +32,7 @@ Hardware is CERN-OHL-S-2.0. Status is the `status-*` topic on each repository, t
 | [OpenRX-Mono](https://github.com/OpenDrone-hw/OpenRX-Mono) | Dual-band ExpressLRS receiver, one LR1121 radio, one U.FL antenna | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRX-Mono.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenFrame-3F](https://github.com/OpenDrone-hw/OpenFrame-3F) | CNC carbon fibre freestyle frame, 3" | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-3F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenFrame-5F](https://github.com/OpenDrone-hw/OpenFrame-5F) | CNC carbon fibre freestyle frame, 5" | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenFrame-5F.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenMotor](https://github.com/OpenDrone-hw/OpenMotor) | OEM brushless motors | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenMotor.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
+| [OpenMotor](https://github.com/OpenDrone-hw/OpenMotor) | Brushless motors for OpenFrame, 3" and 5" | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenMotor.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 
 ### Not in production
 
