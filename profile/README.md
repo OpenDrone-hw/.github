@@ -65,7 +65,6 @@ Incutec does not make these versions. The designs stay open source.
 | [OpenDrone-Fixtures](https://github.com/OpenDrone-hw/OpenDrone-Fixtures) | Test fixtures, flashing jigs and bench boards |
 | [OpenDrone-Brand](https://github.com/OpenDrone-hw/OpenDrone-Brand) | Logos, colour tokens and usage rules, plus the generator |
 | [OpenDrone-Web](https://github.com/OpenDrone-hw/OpenDrone-Web) | The opendrone.be storefront |
-| [discord](https://github.com/OpenDrone-hw/discord) | Configuration as code and bot for the OpenDrone Discord server |
 
 ## Firmware
 
