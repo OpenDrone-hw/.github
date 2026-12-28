@@ -71,7 +71,7 @@ If it ain't broke, don't fix it. The boards run
 [Betaflight](https://github.com/betaflight/betaflight),
 [AM32](https://github.com/am32-firmware/AM32) and
 [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS).
-Which build each board ships with: [opendrone.be/guides/flash](https://opendrone.be/guides/flash).
+Which build the flight controllers and ESCs ship with: [opendrone.be/api/firmware.json](https://opendrone.be/api/firmware.json).
 
 ## Licensing and certification
 

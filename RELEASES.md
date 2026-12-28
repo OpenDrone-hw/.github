@@ -19,8 +19,9 @@ paths.
 
 ## Firmware
 
-Which firmware each board ships with, which file and how to update it:
-[opendrone.be/guides/flash](https://opendrone.be/guides/flash).
+Which firmware the flight controllers and ESCs ship with:
+[opendrone.be/api/firmware.json](https://opendrone.be/api/firmware.json).
+How to update: [opendrone.be/guides/flash](https://opendrone.be/guides/flash).
 
 Radio certification testing uses a separate laboratory build with test modes,
 such as continuous transmit on a fixed channel. It never ships.

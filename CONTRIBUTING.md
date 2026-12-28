@@ -244,6 +244,8 @@ what differs.
   parser, `kicad-cli sch upgrade --force`, then an ERC and netlist diff.
 - **Close KiCad** before a script writes: it overwrites files on save and
   reads the library tables only at start.
+- **Run ERC and DRC** before every pull request, DRC with
+  `--schematic-parity --refill-zones`.
 - **Project-local libraries only.** Place parts from `hardware/KiCad-Library`
   first, else import into `hardware/lib` with easyeda2kicad and fix its output
   by hand. A library update is its own reviewed commit, then DRC.
