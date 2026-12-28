@@ -11,15 +11,11 @@ body:
     attributes:
       label: Board or frame revision
       description: Printed on the board, for example REV3.3. Write "no marking" if there is none.
-    validations:
-      required: true
   - type: input
     id: firmware
     attributes:
       label: Firmware and version
       description: The file name you flashed, or the output of `version` in the Betaflight CLI. Write "as shipped" or "none" if that is the case.
-    validations:
-      required: true
   - type: textarea
     id: symptom
     attributes:
