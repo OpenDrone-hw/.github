@@ -12,5 +12,3 @@ body:
     attributes:
       label: Why
       description: What you are building, and what gets in the way today.
-    validations:
-      required: true

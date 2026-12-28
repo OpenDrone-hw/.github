@@ -27,8 +27,6 @@ product sold. If Incutec disappears, the files stay yours.
 | Version Control | git | git, or Onshape's own versions and branches |
 | Getting access | Fork the repo | Fork the repo. Onshape documents are by invite |
 
-A repository holds design files only. Sourcing (suppliers, prices, quotes, RFQs, contacts) is handled by Incutec and never lives in OpenDrone repositories.
-
 Tools:
 
 [![KiCad](https://img.shields.io/badge/KiCad-10-314CB0?logo=kicad&logoColor=white)](https://www.kicad.org/)
@@ -79,8 +77,8 @@ Admins move the status.
 
 ## 1. Planned
 
-No design exists yet. `README.md` holds the specification, why it exists, its
-constraints and prior art; `AGENTS.md` a short repository brief. A `research/`
+No design exists yet. `README.md` says what the board is and why, and has a table
+of targets; `AGENTS.md` is a short repository brief. A `research/`
 folder may collect competing products, teardowns and candidate parts. Open
 questions are GitHub issues. Discussion happens on Discord.
 
@@ -95,10 +93,10 @@ holds up, an admin creates the repo, or transfers yours into the organisation.
 2. Clone it with `git clone --recurse-submodules`. The template carries the
    shared library as the submodule `hardware/KiCad-Library`, see
    [Parts](#parts-reduce-reuse-recycle).
-3. Write the specification into `README.md`. The template README is the
-   planned-stage skeleton: fill the brackets, keep the section order.
-4. Fill `AGENTS.md` with verified repository facts. Omit sections that do not
-   yet apply; do not add assignments, TODOs or speculative decisions.
+3. Write into `README.md` what the board is, why, and a table of targets: fill
+   the brackets of the template.
+4. Fill `AGENTS.md` with what the KiCad files show. Omit sections that do not
+   yet apply.
 5. `gh repo edit OpenDrone-hw/<repo> --add-topic status-planned` (admin), and
    the shared topics `open-hardware`, `kicad` (or `cad`), plus one for the
    product kind: `esc`, `flight-controller`, `receiver`, `vtx`, `remote-id`,
@@ -114,8 +112,7 @@ holds up, an admin creates the repo, or transfers yours into the organisation.
 The design is being drawn. Prototypes may be ordered. Schematics may change.
 
 > [!IMPORTANT]
-> KiCad files cannot be merged. If two people edit the same `.kicad_pcb`, one
-> of them loses their work: claim a layout on Discord first.
+> KiCad files cannot be merged, so say what you intend to change before you do on Discord.
 
 ### Don't start from nothing
 
@@ -123,7 +120,7 @@ The design is being drawn. Prototypes may be ordered. Schematics may change.
 |---|---|---|
 | Project template | `hardware-template`, via `File > New Project from Template` | A new board starts from the template |
 | Board Setup > Import Settings from Another Board | One-off, from the template | Brings stackup, constraints, presets, rules |
-| `.kicad_dru` | Per project, committed, canonical block copied from the template | Custom rules as reviewable text |
+| `.kicad_dru` | Per project, committed, copied from the template | Custom rules as reviewable text |
 | Lib tables | Project-local, `${KIPRJMOD}` relative | Portable paths. Global libraries are never used |
 | Shared library | Submodule `hardware/KiCad-Library`, nickname `OpenDrone` | The manufactured-parts catalogue, including exact component PDFs. Its 3D and datasheet paths resolve through the project text variable `OPENDRONE_LIB` |
 
@@ -132,10 +129,8 @@ copper and need 0.16 mm clearance and track width on the outer copper layers.
 
 ### Parts: Reduce, !Reuse!, Recycle?
 
-[OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library) is
-the catalogue of parts that have been manufactured: every non-generic part of a
-board at `status-alpha` or beyond, each with one exact datasheet PDF in
-`datasheet/`. `PARTS-USED.md` lists every part and the boards that use it.
+[OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library) holds
+the parts of boards we have made; `PARTS-USED.md` lists them.
 Every repo carries it as the submodule `hardware/KiCad-Library`, nickname
 `OpenDrone`. Place parts from it first; import into the repo's own `lib` only
 what it lacks. Details: the [library README](https://github.com/OpenDrone-hw/KiCad-Library#usage).
@@ -180,8 +175,7 @@ Keep [`AGENTS.md`](https://agents.md) up to date with the KiCad files.
 ```
 
 Mechanical repos (OpenFrame) have one directory per size or variant with the
-CAD source, STEP files and drawings. Fixtures, jigs and test boards go in
-[OpenDrone-Fixtures](https://github.com/OpenDrone-hw/OpenDrone-Fixtures).
+CAD source, STEP files and drawings.
 
 **Commit:** schematic, PCB and project source; project-local libraries; the
 `hardware/KiCad-Library` submodule pointer; `.kicad_dru`;
@@ -206,8 +200,8 @@ published), and its parts join the shared library. Between alpha and beta a
 board usually gets a [JustFPV](https://www.youtube.com/@justfpv1432) video;
 contributors are named in it if they want.
 
-One board revision is one tag and one GitHub release:
-[RELEASES.md](https://github.com/OpenDrone-hw/.github/blob/main/RELEASES.md).
+One board revision is one tag and one GitHub release, with the schematic PDF
+and the STEP file ([RELEASES.md](https://github.com/OpenDrone-hw/.github/blob/main/RELEASES.md)).
 
 **Moves on when the design is settled, tested and reviewed enough to sell.**
 
@@ -234,7 +228,7 @@ A maintainer runs the imports for specifications and downloads.
 | Downloads | Release assets, named `<Repo>-<rev>.step`, `<Repo>-<rev>-schematic.pdf` | Imported by `sync:downloads` when the downloads chapter is switched on |
 | Provenance | Commits and contributors | Fetched live: latest commit, the contributors chapter on the product page |
 
-A repo appears on the roadmap and vote ballot once an admin adds it to
+A repo appears on the roadmap once an admin adds it to
 [OpenDrone-Web](https://github.com/OpenDrone-hw/OpenDrone-Web)
 (`app/lib/roadmap-data.ts`, `content/copy/roadmap.json`). Intros, pin
 call-outs and box contents are editorial and live on the site. Keep the
@@ -250,14 +244,8 @@ what differs.
   parser, `kicad-cli sch upgrade --force`, then an ERC and netlist diff.
 - **Close KiCad** before a script writes: it overwrites files on save and
   reads the library tables only at start.
-- **Agents edit metadata only** (part numbers, datasheet links, text
-  variables). They never change nets, wiring, routing, placement, footprints
-  or a value that changes the circuit: a person does that by hand.
-- **One person holds a layout at a time.** KiCad files do not merge: claim it
-  on Discord first.
 - **Run ERC and DRC** before every pull request, DRC with
-  `--schematic-parity --refill-zones`. A new finding type or a higher count
-  needs review before merge.
+  `--schematic-parity --refill-zones`.
 - **Project-local libraries only.** Place parts from `hardware/KiCad-Library`
   first, else import into `hardware/lib` with easyeda2kicad and fix its output
   by hand. A library update is its own reviewed commit, then DRC.
@@ -284,7 +272,7 @@ You are responsible for what you commit. If you do not personally understand wha
 | | |
 |---|---|
 | ✅ | Research and datasheet reading, component search and sourcing, BOM work, library management, running ERC, DRC checks and explaining what came back, documentation, and project management. |
-| ❌ | It does not make schematics, place parts or route a board. |
+| ❌ | It changes a schematic only when a person asked for it and checks it. It does not place parts or route a board. |
 
 # Licensing
 

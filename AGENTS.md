@@ -6,5 +6,5 @@ Validate: none (no tests or CI workflow)
 
 ## Boundaries
 
-- Public repository: no product status, assignments, open questions or specifications.
+- No status in text: the badge shows it.
 - Release software documented for contributors lives in a public OpenDrone repository.

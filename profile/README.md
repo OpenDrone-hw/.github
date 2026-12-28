@@ -62,7 +62,6 @@ Incutec does not make these versions. The designs stay open source.
 | [OpenRX](https://github.com/OpenDrone-hw/OpenRX) | ExpressLRS receiver family hub; the board sources live in the four OpenRX repositories above |
 | [KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library) | Shared KiCad symbol, footprint and 3D-model library |
 | [hardware-template](https://github.com/OpenDrone-hw/hardware-template) | Template for OpenDrone hardware repos |
-| [OpenDrone-Fixtures](https://github.com/OpenDrone-hw/OpenDrone-Fixtures) | Test fixtures, flashing jigs and bench boards |
 | [OpenDrone-Brand](https://github.com/OpenDrone-hw/OpenDrone-Brand) | Logos, colour tokens and usage rules, plus the generator |
 | [OpenDrone-Web](https://github.com/OpenDrone-hw/OpenDrone-Web) | The opendrone.be storefront |
 
@@ -72,7 +71,7 @@ If it ain't broke, don't fix it. The boards run
 [Betaflight](https://github.com/betaflight/betaflight),
 [AM32](https://github.com/am32-firmware/AM32) and
 [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS).
-Which build each board ships with: [opendrone.be/guides/flash](https://opendrone.be/guides/flash).
+Which build the flight controllers and ESCs ship with: [opendrone.be/api/firmware.json](https://opendrone.be/api/firmware.json).
 
 ## Licensing and certification
 
