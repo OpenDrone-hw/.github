@@ -20,11 +20,9 @@ paths.
 ## Firmware
 
 The firmware table in a product's README is the one place for what it ships
-with, the newest version we tested, the official release and how to update:
-[OpenESC-30x30](https://github.com/OpenDrone-hw/OpenESC-30x30#firmware-and-first-power-up).
-opendrone.be reads that table. For a product without one, what it ships with is
-in [opendrone.be/api/firmware.json](https://opendrone.be/api/firmware.json).
-How to update a flight controller: [opendrone.be/guides/flash](https://opendrone.be/guides/flash).
+with, the newest version we tested, the official release and how to update, as
+in the [OpenESC-30x30](https://github.com/OpenDrone-hw/OpenESC-30x30#firmware-and-first-power-up).
+opendrone.be reads the tables of the FCs and ESCs.
 
 - People update with the official Betaflight, AM32 or ExpressLRS tool. We offer
   a file of our own only while no stable official release has the product, with
