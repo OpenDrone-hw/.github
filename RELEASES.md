@@ -19,9 +19,17 @@ paths.
 
 ## Firmware
 
-Which firmware the flight controllers and ESCs ship with:
-[opendrone.be/api/firmware.json](https://opendrone.be/api/firmware.json).
-How to update a flight controller: [opendrone.be/guides/flash](https://opendrone.be/guides/flash).
+The firmware table in a product's README is the one place for what it ships
+with, the newest version we tested, the official release and how to update, as
+in the [OpenESC-30x30](https://github.com/OpenDrone-hw/OpenESC-30x30#firmware-and-first-power-up).
+opendrone.be reads the tables of the FCs and ESCs.
+
+- People update with the official Betaflight, AM32 or ExpressLRS tool. We offer
+  a file of our own only while no stable official release has the product, with
+  its SHA-256 and a link to its source.
+- A fork is only for what is not in the official project. When a stable official
+  release has it, the README points there and the fork is archived. It is not
+  deleted, because it holds the source of firmware we shipped.
 
 Radio certification testing uses a separate laboratory build with test modes,
 such as continuous transmit on a fixed channel. It never ships.
