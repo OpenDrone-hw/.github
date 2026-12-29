@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://opendrone.be">opendrone.be</a> ·
-  <a href="https://discord.gg/v3sWmTcx3R">Discord</a> ·
-  <a href="https://opendrone.be/preorder">Preorder</a> ·
-  <a href="https://opendrone.be/roadmap">Roadmap</a> ·
+  <a href="https://opendrone.be">opendrone.be</a>&nbsp;&nbsp;
+  <a href="https://discord.gg/v3sWmTcx3R">Discord</a>&nbsp;&nbsp;
+  <a href="https://opendrone.be/preorder">Preorder</a>&nbsp;&nbsp;
+  <a href="https://opendrone.be/roadmap">Roadmap</a>&nbsp;&nbsp;
   <a href="https://opendrone.be/newsletter">Newsletter</a>
 </p>
 
@@ -67,8 +67,8 @@ Incutec does not make these versions. The designs stay open source.
 
 ## Firmware
 
-If it ain't broke, don't fix it. The boards run
-[Betaflight](https://github.com/betaflight/betaflight),
+If it ain't broke, don't fix it. The FCs, ESCs
+and receivers run [Betaflight](https://github.com/betaflight/betaflight),
 [AM32](https://github.com/am32-firmware/AM32) and
 [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS).
 Which build the flight controllers and ESCs ship with: [opendrone.be/api/firmware.json](https://opendrone.be/api/firmware.json).
