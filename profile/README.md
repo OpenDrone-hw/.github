@@ -53,7 +53,7 @@ Incutec does not make these versions. The designs stay open source.
 | [OpenRemoteID](https://github.com/OpenDrone-hw/OpenRemoteID) | Open hardware concept for a standalone Remote ID module: ESP32-C3 plus GNSS receiver. Not a compliant product | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenRemoteID.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [Charger](https://github.com/OpenDrone-hw/Charger) | Distributed USB-C LiPo charger for FPV packs | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/Charger.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 | [OpenGPS](https://github.com/OpenDrone-hw/OpenGPS) | GPS board | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenGPS.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
-| [OpenLED](https://github.com/BinaryHippie/OpenLED) | Arm LED board, 4x WS2812B. Lives in a contributor's account, not the org. CERN-OHL-S-2.0 | planned |
+| [OpenLED](https://github.com/BinaryHippie/OpenLED) | Arm LED board, 4x WS2812B. Lives in a contributor's account, not the org. CERN-OHL-S-2.0 | [![status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenLED.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project) |
 
 ### Shared
 

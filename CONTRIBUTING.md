@@ -278,7 +278,6 @@ You are responsible for what you commit. If you do not personally understand wha
 
 Hardware is [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt), reciprocal
 copyleft: ship a modified board and you share its sources on the same terms.
-GitHub reports it as `NOASSERTION`; the `LICENSE` file is authoritative.
 
 **Names.** *incutec* is a trademark, *OpenDrone* is not. Build the designs,
 sell them, name them as you like, but do not present them as incutec products.
